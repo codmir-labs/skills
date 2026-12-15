@@ -13,10 +13,10 @@
 </p>
 
 <p align="center">
-  <a href="#claude-code"><img alt="Claude Code" src="https://img.shields.io/badge/Claude%20Code-skills-D97757?style=flat-square&logo=claude&logoColor=white"></a>
-  <a href="#cursor"><img alt="Cursor" src="https://img.shields.io/badge/Cursor-skills-000000?style=flat-square&logo=cursor&logoColor=white"></a>
-  <a href="#github-copilot"><img alt="GitHub Copilot" src="https://img.shields.io/badge/GitHub%20Copilot-skills-000000?style=flat-square&logo=githubcopilot&logoColor=white"></a>
-  <a href="#windsurf"><img alt="Windsurf" src="https://img.shields.io/badge/Windsurf-skills-0B100F?style=flat-square&logo=windsurf&logoColor=white"></a>
+  <a href="#claude-code"><img alt="Claude Code" src="https://img.shields.io/badge/Claude%20Code-skills-171717?style=flat-square&logo=claude&logoColor=white"></a>
+  <a href="#cursor"><img alt="Cursor" src="https://img.shields.io/badge/Cursor-skills-171717?style=flat-square&logo=cursor&logoColor=white"></a>
+  <a href="#github-copilot"><img alt="GitHub Copilot" src="https://img.shields.io/badge/GitHub%20Copilot-skills-171717?style=flat-square&logo=githubcopilot&logoColor=white"></a>
+  <a href="#windsurf"><img alt="Windsurf" src="https://img.shields.io/badge/Windsurf-skills-171717?style=flat-square&logo=windsurf&logoColor=white"></a>
 </p>
 
 <p align="center">
